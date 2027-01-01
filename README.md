@@ -1,16 +1,47 @@
-## Hi there 👋
+## Hi, I am Shahana Sherin,
 
-<!--
-**shahanasherin2208uv/shahanasherin2208uv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Electronics and Communication Engineering student. I am passionate about technology, programming, solving real-world engineering problems.
 
-Here are some ideas to get you started:
+I enjoy exploring innovative ideas, developing technical projects and continuously learning new skills in electronics and computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## EDUCATION
+
+Degree: B.Tech in Electronics and Communication Engineering
+Institution: Government Engineering College, Kozhikode
+University: APJ Abdul Kalam Technological University (KTU)
+Graduation Year: 2027
+
+## Programming Languages
+
+C
+C++
+Python
+
+## Technical Interests
+
+- Digital Electronics and VLSI Design
+- Signal Processing
+- Embedded Systems
+- Internet of Things (IoT)
+- Engineering Simulations
+
+## Currently Learning
+
+- Data Structures and Algorithms using C++
+- Digital Electronics
+- Optimization Techniques
+- Problem Solving and Engineering Innovation
+- GATE Electronics and Communication (GATE EC) Preparation
+
+## PROJECTS
+
+### PSO-Based Hybrid Optimization for Sidelobe Reduction in Linear Antenna Array
+- Working on Sidelobe Reduction using Optimization Techniques (PSO and FPA) of the Radiation Pattern of Linear array.
+- Optimizing antenna excitation weights and position of antenna elements.
+- Tools: Python, NumPy and Matplotlib
+
+## 🔗 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/shahana-sherin22/)
+- [Kaggle](https://www.kaggle.com/shahanasherin22)
+
